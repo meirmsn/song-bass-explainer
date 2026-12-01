@@ -13,10 +13,8 @@
  * is not the tonic, and this chord is not itself the tonic. Otherwise the
  * diatonic numeral stands.
  *
- * The compound key "Dm/F" is the one historical exception. Its numerals stay
- * exactly as the old hard-coded function wrote them: D minor except chorus
- * and vamp, which are F major, including "II (V of V)", "V/ii", "V/vi",
- * and "♭VII (→♭III)".
+ * A compound key such as "Dm/F" uses the first listed key (here D minor).
+ * A section key replaces that whole string before it is parsed.
  */
 
 const ROMAN_PC = {
@@ -29,7 +27,7 @@ const MAJOR_STEPS = [0, 2, 4, 5, 7, 9, 11];
 const FLAT = "♭";
 const SHARP = "♯";
 
-/** Header key is demo.keys; section.key wins when a section names its own. */
+/** Header key is demo.keys; section.key wins when a section names its own. Compound keys stay intact here; romanFor reads the first key. */
 export function harmonyKeyFor(demo, sec) {
   if (sec && sec.key != null && String(sec.key).trim() !== "") return String(sec.key).trim();
   const fromHeader = demo && demo.keys != null ? String(demo.keys).trim() : "";
@@ -40,34 +38,18 @@ export function harmonyKeyFor(demo, sec) {
 
 /**
  * @param {string} chord
- * @param {string} kind section kind (only the Dm/F legacy path reads it)
+ * @param {string} kind section kind; the key string selects the tonic, not kind
  * @param {string} nextChord next bar in the current view; "" on the last bar
  * @param {string} key demo.keys, or section.key when the section has one
  */
 export function romanFor(chord, kind, nextChord, key) {
-  const keyStr = key == null ? "" : String(key).trim();
-  if (keyStr === "Dm/F") return legacyRomanForDmF(chord, kind, nextChord);
   if (!chord || !String(chord).trim()) return "";
   const parsed = parseRomanChord(chord);
   if (!parsed) return "";
-  const tonic = parseRomanKey(keyStr);
+  const tonic = parseRomanKey(key);
   const applied = secondaryDominant(parsed, nextChord, tonic);
   if (applied) return applied;
   return degreeNumeral(parsed, tonic, true);
-}
-
-function legacyRomanForDmF(chord, kind, nextChord) {
-  if (!chord) return "";
-  const inF = kind === "chorus" || kind === "vamp";
-  if (inF && chord === "G") return "II (V of V)";
-  if (inF && chord === "D" && (nextChord === "Gm" || nextChord === "G")) return "V/ii";
-  if (inF && chord === "A" && (nextChord === "Dm" || nextChord === "D")) return "V/vi";
-  if (!inF && chord === "E") return "II (V of V)";
-  if (!inF && chord === "A") return "V";
-  if (!inF && chord === "C" && nextChord === "F") return "♭VII (→♭III)";
-  const dm = { Dm:"i", D:"I", Am:"v", A:"V", C:"♭VII", Cm:"♭vii", Bb:"♭VI", Bbm:"♭vi", Gm:"iv", G:"IV", F:"♭III", Ab:"♭V", Eb:"♭II", Db:"♭i", Em:"ii" };
-  const f = { F:"I", C:"V", Cm:"v", Bb:"IV", Bbm:"iv", Dm:"vi", D:"VI", Am:"iii", A:"III", Gm:"ii", G:"II", Ab:"♭III", Eb:"♭VII", Db:"♭VI" };
-  return (inF ? f : dm)[chord] || "";
 }
 
 function normAcc(acc) {

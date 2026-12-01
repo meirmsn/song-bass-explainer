@@ -1,7 +1,6 @@
 {
-  "note": "Pinned output of player.js romanFor(chord, kind, nextChord) before the key-aware rewrite. Section bars are the view makeChords renders: [section.first, section.end), next chord is the next bar in that view (empty on the last bar). lookup is the same function on every chord it knows, for verse (Dm) and chorus (F), including the special labels.",
+  "note": "Pinned output of the general romanFor for the private Dm/F fixture. The compound key is read as its first key, D minor, in every section. The view matches makeChords: bars [section.first, section.end), next chord empty on the last bar.",
   "cellCount": 84,
-  "tripleCount": 38,
   "sections": [
     {
       "id": "intro",
@@ -67,7 +66,7 @@
           "bar": 7,
           "chord": "F",
           "next": "Bb",
-          "roman": "♭III"
+          "roman": "V/♭VI"
         },
         {
           "bar": 8,
@@ -107,49 +106,49 @@
           "bar": 12,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 13,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 14,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 15,
           "chord": "Dm",
           "next": "F",
-          "roman": "vi"
+          "roman": "i"
         },
         {
           "bar": 16,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 17,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 18,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 19,
           "chord": "Dm",
           "next": "",
-          "roman": "vi"
+          "roman": "i"
         }
       ]
     },
@@ -271,49 +270,49 @@
           "bar": 36,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 37,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 38,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 39,
           "chord": "Dm",
           "next": "F",
-          "roman": "vi"
+          "roman": "i"
         },
         {
           "bar": 40,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 41,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 42,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 43,
           "chord": "Dm",
           "next": "",
-          "roman": "vi"
+          "roman": "i"
         }
       ]
     },
@@ -479,97 +478,97 @@
           "bar": 64,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 65,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 66,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 67,
           "chord": "Dm",
           "next": "F",
-          "roman": "vi"
+          "roman": "i"
         },
         {
           "bar": 68,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 69,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 70,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 71,
           "chord": "Dm",
           "next": "F",
-          "roman": "vi"
+          "roman": "i"
         },
         {
           "bar": 72,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 73,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 74,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 75,
           "chord": "Dm",
           "next": "F",
-          "roman": "vi"
+          "roman": "i"
         },
         {
           "bar": 76,
           "chord": "F",
           "next": "C",
-          "roman": "I"
+          "roman": "♭III"
         },
         {
           "bar": 77,
           "chord": "C",
           "next": "Bb",
-          "roman": "V"
+          "roman": "♭VII"
         },
         {
           "bar": 78,
           "chord": "Bb",
           "next": "Dm",
-          "roman": "IV"
+          "roman": "♭VI"
         },
         {
           "bar": 79,
           "chord": "Dm",
           "next": "",
-          "roman": "vi"
+          "roman": "i"
         }
       ]
     },
@@ -606,1844 +605,6 @@
           "roman": "i"
         }
       ]
-    }
-  ],
-  "lookup": [
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "G",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "D",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "F",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "C",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "i"
-    },
-    {
-      "chord": "Dm",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "i"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "G",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "D",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "F",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "C",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "I"
-    },
-    {
-      "chord": "D",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "I"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "G",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "D",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "F",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "C",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "v"
-    },
-    {
-      "chord": "Am",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "v"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "G",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "D",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "F",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "C",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "V"
-    },
-    {
-      "chord": "A",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭VII (→♭III)"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "C",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Cm",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭vii"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bb",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭vi"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "G",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "D",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "F",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "C",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "iv"
-    },
-    {
-      "chord": "Gm",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "iv"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "G",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "D",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "F",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "C",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "IV"
-    },
-    {
-      "chord": "G",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "IV"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭III"
-    },
-    {
-      "chord": "F",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Ab",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭V"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Eb",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭II"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "G",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "D",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "F",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "C",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Db",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "♭i"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "G",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "D",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "F",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "C",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "ii"
-    },
-    {
-      "chord": "Em",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "ii"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "G",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "D",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "F",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "C",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "E",
-      "kind": "verse",
-      "next": "Am",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "Gm",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "G",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "Dm",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "D",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "F",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "C",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "Bb",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "verse",
-      "next": "Am",
-      "roman": ""
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "I"
-    },
-    {
-      "chord": "F",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "I"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "V"
-    },
-    {
-      "chord": "C",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "V"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "v"
-    },
-    {
-      "chord": "Cm",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "v"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bb",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "IV"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "iv"
-    },
-    {
-      "chord": "Bbm",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "iv"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "vi"
-    },
-    {
-      "chord": "Dm",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "vi"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "V/ii"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "V/ii"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "VI"
-    },
-    {
-      "chord": "D",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "VI"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "iii"
-    },
-    {
-      "chord": "Am",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "iii"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "V/vi"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "V/vi"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "III"
-    },
-    {
-      "chord": "A",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "III"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "ii"
-    },
-    {
-      "chord": "Gm",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "ii"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "G",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "II (V of V)"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Ab",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "♭III"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Eb",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "♭VII"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "G",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "D",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "F",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "C",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Db",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": "♭VI"
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "G",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "D",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "F",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "C",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": ""
-    },
-    {
-      "chord": "Em",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "G",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "D",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "F",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "C",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": ""
-    },
-    {
-      "chord": "E",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "Gm",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "G",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "Dm",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "D",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "F",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "C",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "Bb",
-      "roman": ""
-    },
-    {
-      "chord": "",
-      "kind": "chorus",
-      "next": "Am",
-      "roman": ""
     }
   ]
 }

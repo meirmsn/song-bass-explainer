@@ -1,11 +1,11 @@
 /**
  * Roman numerals under the chord row.
  *
- * Private Dm/F output is pinned to the numerals the old romanFor returned.
- * The walk matches makeChords: the view is section.first .. section.end - 1,
- * next is the next bar's chord inside that view (empty on the last bar),
- * and kind is the section kind. The key is the section key when it has one,
- * otherwise the header key (demo.keys).
+ * The private compound key is pinned to the general method: the first key,
+ * D minor, in every section. The walk matches makeChords: the view is
+ * section.first .. section.end - 1, next is the next bar's chord inside that
+ * view (empty on the last bar), and the key is the section key when it has
+ * one, otherwise the header key (demo.keys).
  */
 import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
@@ -46,7 +46,10 @@ function sectionNumerals(demo, sec) {
 
 describe("roman module stays the player copy", () => {
   it("player.js embeds src/roman.mjs and passes the section key", () => {
-    expect(playerRomanModule()).toBe(srcRomanModule());
+    const moduleSrc = srcRomanModule();
+    expect(playerRomanModule()).toBe(moduleSrc);
+    expect(moduleSrc).not.toContain("legacyRomanForDmF");
+    expect(moduleSrc).not.toContain('=== "Dm/F"');
     const src = readFileSync(join(root, "../public/js/player.js"), "utf8");
     expect(src).toContain("romanFor(b.chord, kind, next, key)");
     expect(src).toContain("harmonyKeyFor(demo, sec)");
@@ -77,19 +80,8 @@ describe("private Dm/F roman numerals (pinned)", () => {
     const cellCount = got.reduce((n, sec) => n + sec.bars.length, 0);
     expect(cellCount).toBe(84);
     expect(cellCount).toBe(expected.cellCount);
+    expect(expected.lookup).toBeUndefined();
     expect(got).toEqual(expected.sections);
-  });
-
-  it("keeps the old lookup, including its special labels", () => {
-    expect(expected.lookup.length).toBeGreaterThan(0);
-    for (const row of expected.lookup) {
-      expect(pinned(row.chord, row.kind, row.next), `${row.kind} ${row.chord} next=${row.next}`).toBe(row.roman);
-    }
-    const labels = new Set(expected.lookup.map((row) => row.roman));
-    expect(labels.has("II (V of V)")).toBe(true);
-    expect(labels.has("V/ii")).toBe(true);
-    expect(labels.has("V/vi")).toBe(true);
-    expect(labels.has("♭VII (→♭III)")).toBe(true);
   });
 });
 
@@ -145,7 +137,11 @@ describe("public demo roman numerals", () => {
     expect(harmonyKeyFor({ keys: "C", key: "Am" }, {})).toBe("C");
     expect(harmonyKeyFor({ key: "Em" }, null)).toBe("Em");
     expect(romanFor("Bb", "verse", "", "F")).toBe("IV");
-    expect(romanFor("Bb", "verse", "", "Dm/F")).toBe("♭VI");
+    expect(romanFor("F", "chorus", "", "F")).toBe("I");
+    expect(romanFor("Bb", "chorus", "", "Dm/F")).toBe("♭VI");
+    expect(romanFor("Bb", "chorus", "", "Dm/F")).toBe(romanFor("Bb", "verse", "", "Dm"));
+    expect(romanFor("F", "chorus", "C", "Dm/F")).toBe("♭III");
+    expect(romanFor("F", "verse", "Bb", "Dm/F")).toBe("V/♭VI");
   });
 });
 
@@ -188,7 +184,8 @@ describe("roman qualities, borrowing, and secondary dominants", () => {
     expect(romanFor("E7", "bridge", "Am", "Am")).toBe("V7");
     expect(romanFor("A7", "verse", "D7", "Am")).toBe("I7");
     expect(romanFor("G", "chorus", "C", "F")).toBe("V/V");
-    expect(romanFor("G", "chorus", "", "Dm/F")).toBe("II (V of V)");
-    expect(romanFor("C", "verse", "F", "Dm/F")).toBe("♭VII (→♭III)");
+    expect(romanFor("G", "chorus", "", "Dm/F")).toBe("IV");
+    expect(romanFor("C", "verse", "F", "Dm/F")).toBe("V/♭III");
+    expect(romanFor("C", "verse", "Dm", "Dm/F")).toBe("♭VII");
   });
 });
